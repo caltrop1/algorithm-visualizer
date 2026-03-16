@@ -1,0 +1,81 @@
+:root {
+  --bar-width: 8vw;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.top-controls {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #ddd;
+  padding: 10px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  z-index: 50;
+}
+.slider-group {
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+.slider-group label {
+  font-weight: 600;
+  color: #333;
+}
+.slider-group input[type="range"] {
+  width: 220px;
+}
+.array-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  overflow-x: auto;
+  padding: 12px 0;
+  margin-top: 8px;
+  min-height: 300px;
+}
+.array-bar {
+  background-color: blue;
+  margin: 0 1px;
+  width: var(--bar-width);
+  transition:
+    height 180ms ease,
+    background-color 150ms ease;
+}
+.buttons {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 1000;
+}
+.buttons button {
+  padding: 7px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #4a4a4a;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition:
+    background-color 120ms ease,
+    transform 120ms ease;
+}
+.buttons button:hover {
+  background: #444;
+  transform: translateY(-1px);
+}
+.buttons button:active {
+  transform: translateY(0);
+}
